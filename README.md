@@ -6,7 +6,7 @@ UptimeRobot 监控的静态状态页，**纯前端**：页面直接调 UptimeRob
 https://status.198168.xyz/
 ```
 
-旧地址 `https://239239xyz.github.io/tz/` 会 301 跳到这里。
+旧地址 `https://mydaoke.github.io/tz/` 会 301 跳到这里。
 
 ## 结构
 
