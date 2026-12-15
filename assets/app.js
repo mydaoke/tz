@@ -400,7 +400,7 @@
   el.footMeta.innerHTML =
     '数据来源 <a href="https://uptimerobot.com/" target="_blank" rel="noopener noreferrer">UptimeRobot</a>' +
     ' · 证书数据 <a href="https://sslmate.com/certspotter/" target="_blank" rel="noopener noreferrer">CertSpotter</a>' +
-    ' · 源码 <a href="https://github.com/239239xyz/tz" target="_blank" rel="noopener noreferrer">GitHub</a>';
+    ' · 源码 <a href="https://github.com/mydaoke/tz" target="_blank" rel="noopener noreferrer">GitHub</a>';
 
   skeleton(6);
   load();
