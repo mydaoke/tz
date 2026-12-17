@@ -3,7 +3,7 @@
 UptimeRobot 监控的静态状态页，**纯前端**：页面直接调 UptimeRobot API，不需要任何后端或 CI。
 
 ```
-https://status.198168.xyz/
+https://free8.loc.cc/
 ```
 
 旧地址 `https://mydaoke.github.io/tz/` 会 301 跳到这里。
